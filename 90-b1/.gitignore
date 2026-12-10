@@ -1,0 +1,17 @@
+# 构建产物
+x64/
+obj/
+*.pdb
+*.exe
+*.obj
+*.ilk
+*.ipch
+
+# VS 本地状态
+.vs/
+*.vcxproj.user
+
+# 课程下发的二进制（体积大，随作业包分发）
+bgt_vendored-x64-debug.lib
+bgt.h
+hanoi_menu.lib
